@@ -19,6 +19,42 @@
       color: yellow;
     }
 
+    .site-header {
+      display: grid;
+      grid-template-columns: 110px 1fr 110px;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .site-logo {
+      grid-column: 1;
+      grid-row: 1;
+      display: block;
+      width: 105px;
+      height: auto;
+    }
+
+    .site-header-text {
+      grid-column: 2;
+      grid-row: 1;
+    }
+
+    .site-header-text h1 {
+      margin-top: 0;
+    }
+
+    @media (max-width: 520px) {
+      .site-header {
+        grid-template-columns: 76px 1fr 0;
+        gap: 8px;
+      }
+
+      .site-logo {
+        width: 72px;
+      }
+    }
+
     .projects {
       display: flex;
       flex-direction: column;
@@ -70,9 +106,12 @@
 </head>
 
 <body>
-  <header>
-    <h1>Riley Doherty</h1>
-    <p>Games Development student at Belfast Met. Portfolio going up shortly.</p>
+  <header class="site-header">
+    <img class="site-logo" src="broken-bones-logo.png" alt="Broken Bones game studio logo">
+    <div class="site-header-text">
+      <h1>Riley Doherty</h1>
+      <p>Games Development student at Belfast Met. Portfolio going up shortly.</p>
+    </div>
   </header>
 
   <main class="projects">
@@ -93,7 +132,7 @@
     </article>
 
     <article class="project">
-      <h3><span style="color: purple;">Frosty's Present Dash</span></h3>
+      <h3><span style="color: purple;">placeholder</span></h3>
       <p class="project-meta">Unreal Engine 5 &middot; C++ &middot; Solo</p>
       <p>A 2d platformer were you play as a snowman collecting presents for his company</p>
       <p><strong>My role:</strong> everything.</p>
@@ -101,3 +140,4 @@
   </main>
 </body>
 </html>
+
