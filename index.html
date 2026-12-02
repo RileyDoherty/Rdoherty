@@ -2,81 +2,102 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Riley Doherty — Games Development</title>
+
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      background: #0E0E14;
+      color: #E8E8F0;
+      padding: 18px;
+      line-height: 1.6;
+      text-align: center;
+    }
+
+    h1 {
+      color: yellow;
+    }
+
+    .projects {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 18px;
+    }
+
+    .project {
+      box-sizing: border-box;
+      width: 100%;
+      max-width: 380px;
+      background: #16161F;
+      border: 1px solid #2A2A38;
+      border-radius: 10px;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .project h3 {
+      margin: 0 0 4px;
+    }
+
+    .project-meta {
+      color: #00D6D6;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: .08em;
+      margin: 0 0 12px;
+    }
+
+    .project p {
+      color: #9A9AB0;
+      font-size: 15px;
+    }
+
+    .project strong {
+      color: #FF5A1F;
+    }
+
+    .project-image {
+      display: block;
+      width: 100%;
+      max-width: 600px;
+      height: auto;
+      margin: 18px auto;
+      border-radius: 8px;
+    }
+  </style>
 </head>
+
 <body>
-  <h1><span style="color:yellow" class="center-align">Riley Doherty</span></h1>
-  <p><class="center-align"> Games Development student at Belfast Met. Portfolio going up shortly.</p>
+  <header>
+    <h1>Riley Doherty</h1>
+    <p>Games Development student at Belfast Met. Portfolio going up shortly.</p>
+  </header>
+
+  <main class="projects">
+    <article class="project">
+      <h3><span style="color: red;">Neon Dash</span></h3>
+      <p class="project-meta">Unreal Engine 5 &middot; C++ &middot; Solo</p>
+      <p>A fast paced third person platformer. Get to the end before you meet your end.</p>
+      <p><strong>My role:</strong> everything.</p>
+    </article>
+
+    <img class="project-image" src="level.png" alt="Neon Dash gameplay screenshot">
+
+    <article class="project">
+      <h3><span style="color: yellow;">A Knightly Adventure</span></h3>
+      <p class="project-meta">Unreal Engine 5 &middot; C++ &middot; Group</p>
+      <p>A 3d platformer taken back in a fantasy world were you were tasked by the king and sent on a grand adventure.</p>
+      <p><strong>My role:</strong> coding, ui and level design.</p>
+    </article>
+
+    <article class="project">
+      <h3><span style="color: purple;">placeholder</span></h3>
+      <p class="project-meta">Unreal Engine 5 &middot; C++ &middot; Solo</p>
+      <p>A 2d platformer were you play as a snowman collecting presents for his company</p>
+      <p><strong>My role:</strong> everything.</p>
+    </article>
+  </main>
 </body>
 </html>
-
-
-<style>
-  body { font-family: system-ui, sans-serif; background: #0E0E14;
-         color: #E8E8F0; padding: 18px; line-height: 1.6; }
-  .project { background: #16161F; border: 1px solid #2A2A38;
-             border-radius: 10px; padding: 20px; max-width: 340px; }
-  .project h3 { margin: 0 0 4px; }
-  .project-meta { color: #00D6D6; font-size: 12px;
-                  text-transform: uppercase; letter-spacing: .08em; margin: 0 0 12px; }
-  .project p { color: #9A9AB0; font-size: 15px; }
-  .project strong { color: #FF5A1F; }
-</style>
-
-<article class="project">
-  <h3><span style="color:red">Neon Dash</span></h3>
-  <p class="project-meta">Unreal Engine 5 &middot; C++ &middot; Solo</p>
-  <p>A fast paced third person platformer. Get to the end before you meet your end.</p>
-  <p><strong>My role:</strong> everything.</p>
-</article>
-
-
- <img src="level.png" alt="My photo">
-
-
-
-
-<style>
-  body { font-family: system-ui, sans-serif; background: #0E0E14;
-         color: #E8E8F0; padding: 18px; line-height: 1.6; }
-  .project { background: #16161F; border: 1px solid #2A2A38;
-             border-radius: 10px; padding: 20px; max-width: 340px; }
-  .project h3 { margin: 0 0 4px; }
-  .project-meta { color: #00D6D6; font-size: 12px;
-                  text-transform: uppercase; letter-spacing: .08em; margin: 12 12 12px; }
-  .project p { color: #9A9AB0; font-size: 15px; }
-  .project strong { color: #FF5A1F; }
-</style>
-
-<article class="project">
-  <h3><span style="color:Yellow">A Knightly Adventure</span></h3>
-  <p class="project-meta">Unreal Engine 5 &middot; C++ &middot; Group</p>
-  <p>A 3d platformer taken back in a fantasy world were you were tasked by the king and sent on a grand adventure.</p>
-  <p><strong>My role:</strong> coding, ui and level design.</p>
-</article>
-
-
-
-
-
-
-
-
-<style>
-  body { font-family: system-ui, sans-serif; background: #0E0E14;
-         color: #E8E8F0; padding: 18px; line-height: 1.6; }
-  .project { background: #16161F; border: 1px solid #2A2A38;
-             border-radius: 10px; padding: 20px; max-width: 340px; }
-  .project h3 { margin: 0 0 4px; }
-  .project-meta { color: #00D6D6; font-size: 12px;
-                  text-transform: uppercase; letter-spacing: .08em; margin: 0 0 12px; }
-  .project p { color: #9A9AB0; font-size: 15px; }
-  .project strong { color: #FF5A1F; }
-</style>
-
-<article class="project">
-  <h3><span style="color:purple"> placeholder </span></h3>
-  <p class="project-meta">Unreal Engine 5 &middot; C++ &middot; Solo</p>
-  <p>A 2d platformer were you play as a snowman collecting presents for his company</p>
-  <p><strong>My role:</strong> everything.</p>
-</article>
